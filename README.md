@@ -1,7 +1,6 @@
-# Portfolio Optimization — CVaR Minimization (Group 14)
+# Portfolio Optimization — CVaR Minimization 
 
 **Course:** MSBA Optimization
-**Group 14**
 
 ## Overview
 
